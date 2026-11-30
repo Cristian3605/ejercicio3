@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="cl.iplacex.proyectofinal" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>ProyectoFinalReact</name>
+    <description>
+        Proyecto Final de Programación de Componentes (React + Firebase) empaquetado con Apache Cordova.
+    </description>
+    <author email="cristian@iplacex.cl" href="https://github.com/Cristian3605/proyecto-final-react">
+        Cristian Gajardo
+    </author>
+    <content src="index.html" />
+    <access origin="*" />
+    <allow-navigation href="https://*.firebaseapp.com/*" />
+    <allow-navigation href="https://*.googleapis.com/*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+</widget>
